@@ -12,6 +12,8 @@ README
 
 examples n^ 12 ( openGL n 3) 
 
+Aggiungere .exe
+
 ### FINE PRIMA CONSEGNA
 
 # Extra - Da aggiungere
