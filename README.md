@@ -11,3 +11,12 @@ README
 7: movimento input WASD 
 
 examples n^ 12 ( openGL n 3) 
+
+### FINE PRIMA CONSEGNA
+
+# Extra - Da aggiungere
+- Limite di cuori
+- Farlo più difficile (Spawn di cubi da destra, sinistra e sotto)
+- Aumentare tempo di ricarica scudo/metterlo come bonus
+- (Opzionale) Condizione di vittoria
+- Aggiungere azioni con mouse (azione di incatenamento)
