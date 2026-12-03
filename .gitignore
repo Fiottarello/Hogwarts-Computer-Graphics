@@ -1,0 +1,24 @@
+# cartelle create dalla compilazione (non vanno su GitHub)
+build/
+build-*/
+cmake-build-*/
+out/
+
+# file di Visual Studio / CLion / VS Code
+.vs/
+.idea/
+.vscode/
+*.user
+
+# eseguibili e file compilati
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+
+# file del Mac
+.DS_Store
+
+# cache dell'editor (VS Code / clangd)
+.cache/
