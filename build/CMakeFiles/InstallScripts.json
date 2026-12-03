@@ -1,0 +1,12 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/cmake_install.cmake",
+		"C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-build/cmake_install.cmake",
+		"C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-build/src/cmake_install.cmake",
+		"C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-build/cmake_install.cmake",
+		"C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-build/glm/cmake_install.cmake",
+		"C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/freetype-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

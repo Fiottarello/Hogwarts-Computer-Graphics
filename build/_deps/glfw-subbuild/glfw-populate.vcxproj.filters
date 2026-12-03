@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\build\_deps\glfw-subbuild\CMakeFiles\420df66e490b1cbeaec4073511c19560\glfw-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\build\_deps\glfw-subbuild\CMakeFiles\420df66e490b1cbeaec4073511c19560\glfw-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\build\_deps\glfw-subbuild\CMakeFiles\420df66e490b1cbeaec4073511c19560\glfw-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\build\_deps\glfw-subbuild\CMakeFiles\420df66e490b1cbeaec4073511c19560\glfw-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\build\_deps\glfw-subbuild\CMakeFiles\420df66e490b1cbeaec4073511c19560\glfw-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\build\_deps\glfw-subbuild\CMakeFiles\420df66e490b1cbeaec4073511c19560\glfw-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\build\_deps\glfw-subbuild\CMakeFiles\420df66e490b1cbeaec4073511c19560\glfw-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\build\_deps\glfw-subbuild\CMakeFiles\420df66e490b1cbeaec4073511c19560\glfw-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\build\_deps\glfw-subbuild\CMakeFiles\b2041e2086f9ffe95d493a2d51abd6b7\glfw-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\build\_deps\glfw-subbuild\CMakeFiles\c394d57bdb97f60d7e85282a341e27de\glfw-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\build\_deps\glfw-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\build\_deps\glfw-subbuild\CMakeFiles\glfw-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{B0A061E7-1643-30CF-92CE-97D92BF3E46A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

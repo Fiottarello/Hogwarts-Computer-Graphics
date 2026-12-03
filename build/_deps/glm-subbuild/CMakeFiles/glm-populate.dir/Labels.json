@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/CMakeFiles/glm-populate"
+		},
+		{
+			"file" : "C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/CMakeFiles/855f84965a360355b3e85986351d23ea/glm-populate.rule"
+		},
+		{
+			"file" : "C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/CMakeFiles/a923b9103bd83945a9bb8a3bb320b0f3/glm-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/CMakeFiles/6c50a8517547471e07554e7cb7ebe143/glm-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/CMakeFiles/6c50a8517547471e07554e7cb7ebe143/glm-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/CMakeFiles/6c50a8517547471e07554e7cb7ebe143/glm-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/CMakeFiles/6c50a8517547471e07554e7cb7ebe143/glm-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/CMakeFiles/6c50a8517547471e07554e7cb7ebe143/glm-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/CMakeFiles/6c50a8517547471e07554e7cb7ebe143/glm-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/CMakeFiles/6c50a8517547471e07554e7cb7ebe143/glm-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/CMakeFiles/6c50a8517547471e07554e7cb7ebe143/glm-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"glm-populate"
+		],
+		"name" : "glm-populate"
+	}
+}

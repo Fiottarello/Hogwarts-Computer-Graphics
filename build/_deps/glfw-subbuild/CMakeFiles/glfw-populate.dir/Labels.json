@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate"
+		},
+		{
+			"file" : "C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-subbuild/CMakeFiles/c394d57bdb97f60d7e85282a341e27de/glfw-populate.rule"
+		},
+		{
+			"file" : "C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-subbuild/CMakeFiles/b2041e2086f9ffe95d493a2d51abd6b7/glfw-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-subbuild/CMakeFiles/420df66e490b1cbeaec4073511c19560/glfw-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-subbuild/CMakeFiles/420df66e490b1cbeaec4073511c19560/glfw-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-subbuild/CMakeFiles/420df66e490b1cbeaec4073511c19560/glfw-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-subbuild/CMakeFiles/420df66e490b1cbeaec4073511c19560/glfw-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-subbuild/CMakeFiles/420df66e490b1cbeaec4073511c19560/glfw-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-subbuild/CMakeFiles/420df66e490b1cbeaec4073511c19560/glfw-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-subbuild/CMakeFiles/420df66e490b1cbeaec4073511c19560/glfw-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-subbuild/CMakeFiles/420df66e490b1cbeaec4073511c19560/glfw-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"glfw-populate"
+		],
+		"name" : "glfw-populate"
+	}
+}

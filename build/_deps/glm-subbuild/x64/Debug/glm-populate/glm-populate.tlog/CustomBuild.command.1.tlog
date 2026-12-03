@@ -1,0 +1,150 @@
+^C:\USERS\AGNES\ONEDRIVE\DESKTOP\HOGWARTS-COMPUTER-GRAPHICS\BUILD\_DEPS\GLM-SUBBUILD\CMAKEFILES\6C50A8517547471E07554E7CB7EBE143\GLM-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/glm-populate-prefix/tmp/glm-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/Debug/glm-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AGNES\ONEDRIVE\DESKTOP\HOGWARTS-COMPUTER-GRAPHICS\BUILD\_DEPS\GLM-SUBBUILD\CMAKEFILES\6C50A8517547471E07554E7CB7EBE143\GLM-POPULATE-DOWNLOAD.RULE
+setlocal
+cd C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\build\_deps
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/glm-populate-prefix/tmp/glm-populate-gitclone.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/Debug/glm-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AGNES\ONEDRIVE\DESKTOP\HOGWARTS-COMPUTER-GRAPHICS\BUILD\_DEPS\GLM-SUBBUILD\CMAKEFILES\6C50A8517547471E07554E7CB7EBE143\GLM-POPULATE-UPDATE.RULE
+setlocal
+cd C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\build\_deps\glm-src
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/glm-populate-prefix/tmp/glm-populate-gitupdate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AGNES\ONEDRIVE\DESKTOP\HOGWARTS-COMPUTER-GRAPHICS\BUILD\_DEPS\GLM-SUBBUILD\CMAKEFILES\6C50A8517547471E07554E7CB7EBE143\GLM-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/Debug/glm-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AGNES\ONEDRIVE\DESKTOP\HOGWARTS-COMPUTER-GRAPHICS\BUILD\_DEPS\GLM-SUBBUILD\CMAKEFILES\6C50A8517547471E07554E7CB7EBE143\GLM-POPULATE-CONFIGURE.RULE
+setlocal
+cd C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\build\_deps\glm-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/Debug/glm-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AGNES\ONEDRIVE\DESKTOP\HOGWARTS-COMPUTER-GRAPHICS\BUILD\_DEPS\GLM-SUBBUILD\CMAKEFILES\6C50A8517547471E07554E7CB7EBE143\GLM-POPULATE-BUILD.RULE
+setlocal
+cd C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\build\_deps\glm-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/Debug/glm-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AGNES\ONEDRIVE\DESKTOP\HOGWARTS-COMPUTER-GRAPHICS\BUILD\_DEPS\GLM-SUBBUILD\CMAKEFILES\6C50A8517547471E07554E7CB7EBE143\GLM-POPULATE-INSTALL.RULE
+setlocal
+cd C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\build\_deps\glm-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/Debug/glm-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AGNES\ONEDRIVE\DESKTOP\HOGWARTS-COMPUTER-GRAPHICS\BUILD\_DEPS\GLM-SUBBUILD\CMAKEFILES\6C50A8517547471E07554E7CB7EBE143\GLM-POPULATE-TEST.RULE
+setlocal
+cd C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\build\_deps\glm-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/Debug/glm-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AGNES\ONEDRIVE\DESKTOP\HOGWARTS-COMPUTER-GRAPHICS\BUILD\_DEPS\GLM-SUBBUILD\CMAKEFILES\A923B9103BD83945A9BB8A3BB320B0F3\GLM-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/CMakeFiles/Debug/glm-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/Debug/glm-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AGNES\ONEDRIVE\DESKTOP\HOGWARTS-COMPUTER-GRAPHICS\BUILD\_DEPS\GLM-SUBBUILD\CMAKEFILES\855F84965A360355B3E85986351D23EA\GLM-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\AGNES\ONEDRIVE\DESKTOP\HOGWARTS-COMPUTER-GRAPHICS\BUILD\_DEPS\GLM-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild -BC:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild --check-stamp-file C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glm-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

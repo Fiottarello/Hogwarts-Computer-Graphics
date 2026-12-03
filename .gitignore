@@ -1,5 +1,4 @@
 # cartelle create dalla compilazione (non vanno su GitHub)
-build/
 build-*/
 cmake-build-*/
 out/
@@ -11,11 +10,10 @@ out/
 *.user
 
 # eseguibili e file compilati
-*.exe
-*.obj
-*.o
-*.pdb
-*.ilk
+#*.obj
+#*.o
+#*.pdb
+#*.ilk 
 
 # file del Mac
 .DS_Store

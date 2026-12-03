@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\build\_deps\freetype-subbuild\CMakeFiles\3b0a503da558815813c4db399ceda439\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{D2451276-6289-397B-8F9D-DCEC65F9E4FE}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

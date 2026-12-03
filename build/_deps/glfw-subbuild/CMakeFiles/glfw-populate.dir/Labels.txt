@@ -1,0 +1,14 @@
+# Target labels
+ glfw-populate
+# Source files and their labels
+C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate
+C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-subbuild/CMakeFiles/c394d57bdb97f60d7e85282a341e27de/glfw-populate.rule
+C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-subbuild/CMakeFiles/b2041e2086f9ffe95d493a2d51abd6b7/glfw-populate-complete.rule
+C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-subbuild/CMakeFiles/420df66e490b1cbeaec4073511c19560/glfw-populate-build.rule
+C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-subbuild/CMakeFiles/420df66e490b1cbeaec4073511c19560/glfw-populate-configure.rule
+C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-subbuild/CMakeFiles/420df66e490b1cbeaec4073511c19560/glfw-populate-download.rule
+C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-subbuild/CMakeFiles/420df66e490b1cbeaec4073511c19560/glfw-populate-install.rule
+C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-subbuild/CMakeFiles/420df66e490b1cbeaec4073511c19560/glfw-populate-mkdir.rule
+C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-subbuild/CMakeFiles/420df66e490b1cbeaec4073511c19560/glfw-populate-patch.rule
+C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-subbuild/CMakeFiles/420df66e490b1cbeaec4073511c19560/glfw-populate-test.rule
+C:/Users/agnes/OneDrive/Desktop/Hogwarts-Computer-Graphics/build/_deps/glfw-subbuild/CMakeFiles/420df66e490b1cbeaec4073511c19560/glfw-populate-update.rule

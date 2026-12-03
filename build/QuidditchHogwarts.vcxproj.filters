@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\src\Game.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\src\Mesh.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\src\SpriteRenderer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\src\Text.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\src\Texture.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\src\stb_image.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\external\glad\src\glad.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\agnes\OneDrive\Desktop\Hogwarts-Computer-Graphics\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{36D95B85-B9EC-3C6A-B219-26BC1281940D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
