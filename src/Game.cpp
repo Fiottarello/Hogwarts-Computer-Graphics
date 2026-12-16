@@ -24,6 +24,11 @@
 #include <cstdlib>
 #include <cmath>
 
+#include <assimp/Importer.hpp>
+#include <assimp/scene.h>
+#include <assimp/postprocess.h>
+#include <iostream>
+
 // limiti del mondo visibile
 const float WORLD_HALF_W = 8.0f;
 const float WORLD_HALF_H = 4.5f;
@@ -90,10 +95,18 @@ void Game::init()
     shader       = Shader(getResource("shaders/base.vs").c_str(), getResource("shaders/base.fs").c_str());
     spriteShader = Shader(getResource("shaders/2DImage.vs").c_str(), getResource("shaders/2DImage.fs").c_str());
     textShader   = Shader(getResource("shaders/shaderText.vs").c_str(), getResource("shaders/shaderText.fs").c_str());
+    modelShader  = Shader(getResource("shaders/model.vs").c_str(), getResource("shaders/model.fs").c_str());
 
-    // --- forme ---
+    // --- forme e modelli 3D ---
     quad = createQuad();
     cube = createCube();
+
+    pluffaModel.load(getResource("models/Pluffa.glb"));
+    bolideModel.load(getResource("models/Bolide.glb"));
+    boccinoModel.load(getResource("models/Boccino.glb"));
+    pozioneVitaModel.load(getResource("models/pozione_verde.glb"));
+    pozioneVelenoModel.load(getResource("models/pozione_viola.glb"));
+    scopaModel.load(getResource("models/scopa.glb"));
 
     // --- texture ---
     texCampo              = loadTexture(getResource("textures/campo.png"));
@@ -494,9 +507,16 @@ void Game::spawnItem()
     // grandezza: il boccino e' piccolo (e quindi difficile da prendere)
     float s = 0.6f;
     if (item.type == BOLIDE)  s = 0.7f;
-    if (item.type == BOCCINO) s = 0.4f;
+    if (item.type == BOCCINO) s = boccinoModel.isLoaded() ? 0.85f : 0.4f;
+    if (item.type == POZIONE_VITA && pozioneVitaModel.isLoaded()) s = 0.75f;
+    if (item.type == POZIONE_VELENO && pozioneVelenoModel.isLoaded()) s = 0.75f;
     item.size = glm::vec3(s);
-    item.hitSize = glm::vec2(s * 0.9f, s * 0.9f);
+    if (item.type == BOCCINO)
+        item.hitSize = glm::vec2(0.45f, 0.45f);
+    else if (item.type == POZIONE_VITA || item.type == POZIONE_VELENO)
+        item.hitSize = glm::vec2(0.55f, 0.55f);
+    else
+        item.hitSize = glm::vec2(s * 0.9f, s * 0.9f);
 
     // parte appena sopra lo schermo, in un punto a caso
     float x = (random01() * 2.0f - 1.0f) * (WORLD_HALF_W - 1.0f);
@@ -549,17 +569,76 @@ void Game::removeDead(std::vector<GameObject>& list)
 
 void Game::drawObject(const GameObject& obj, const glm::vec4& tint)
 {
-    // matrice model: prima scala, poi ruota, poi sposta
-    // (nel codice si scrive al contrario, come spiegato nelle slide Part III)
+    // Trasformazioni geometriche
     glm::mat4 model = glm::mat4(1.0f);
     model = glm::translate(model, obj.position);
     model = glm::rotate(model, glm::radians(obj.angle), obj.rotationAxis);
     model = glm::scale(model, obj.size);
+
+    // --- rendering dei modelli 3D (Pluffa, Bolide, Boccino, Pozioni) ---
+    const Model* model3D = nullptr;
+
+// Scopa del giocatore
+if (&obj == &player && scopaModel.isLoaded())
+{
+    model3D = &scopaModel;
+}
+
+// Oggetti che cadono
+else if (obj.mesh == &cube)
+{
+    if (obj.type == PLUFFA && pluffaModel.isLoaded())
+        model3D = &pluffaModel;
+    else if (obj.type == BOLIDE && bolideModel.isLoaded())
+        model3D = &bolideModel;
+    else if (obj.type == BOCCINO && boccinoModel.isLoaded())
+        model3D = &boccinoModel;
+    else if (obj.type == POZIONE_VITA && pozioneVitaModel.isLoaded())
+        model3D = &pozioneVitaModel;
+    else if (obj.type == POZIONE_VELENO && pozioneVelenoModel.isLoaded())
+        model3D = &pozioneVelenoModel;
+}
+
+    if (model3D != nullptr)
+    {
+        modelShader.use();
+
+        // Matrici di trasformazione
+        modelShader.setMat4("projection", projection);
+        modelShader.setMat4("view", view);
+        modelShader.setMat4("model", model);
+
+        // Posizione della sorgente luminosa
+        modelShader.setVec3(
+            "lightPos", glm::vec3(-3.0f, 5.0f, 8.0f)
+        );
+
+        // Colore della luce
+        modelShader.setVec3(
+            "lightColor", glm::vec3(1.0f, 1.0f, 1.0f)
+        );
+
+        // Direzione della camera ortografica
+        modelShader.setVec3(
+            "viewDirection", glm::vec3(0.0f, 0.0f, 1.0f)
+        );
+
+        // Disegno il modello importato
+        model3D->draw(modelShader);
+
+        // Ripristino lo shader originale
+        shader.use();
+
+        return;
+    }
+
+    // --- Rendering originale degli altri oggetti ---
     shader.setMat4("model", model);
     shader.setVec4("tint", tint);
 
     glActiveTexture(GL_TEXTURE0);
     glBindTexture(GL_TEXTURE_2D, obj.texture);
+
     drawMesh(*obj.mesh);
 }
 
@@ -677,7 +756,7 @@ void Game::drawLegend(float y)
     // due righe: oggetti da prendere (verde) e da evitare (rosso), ognuno con la sua icona.
     // Prima calcolo quanto e' larga ogni riga, cosi' la posso centrare.
     const float scale = 0.5f;
-    const float icon = 34.0f;     // grandezza dell'icona in pixel
+    const float icon = 42.0f;     // grandezza dell'icona in pixel
     const float gap = 8.0f;       // spazio tra icona e scritta
     const float space = 40.0f;    // spazio tra un oggetto e l'altro
 
@@ -703,12 +782,51 @@ void Game::drawLegend(float y)
         drawText(title, x, rowY, scale, color);
         x += TextWidth(title, scale) + space;
         for (int i = 0; i < count; i++)
-        {
-            sprites.DrawSprite(texItem[types[i]], glm::vec2(x, rowY - 8.0f), glm::vec2(icon, icon));
-            x += icon + gap;
-            drawText(labels[i], x, rowY, scale, COLOR_WHITE);
-            x += TextWidth(labels[i], scale) + space;
-        }
+{
+    // Oggetto 3D temporaneo per la legenda
+    GameObject preview;
+
+    preview.mesh = &cube;
+    preview.type = types[i];
+    preview.texture = texItem[types[i]];
+
+    // Conversione da coordinate dello schermo
+    // a coordinate del mondo di gioco
+    float worldX =
+        (x + icon / 2.0f) / UI_WIDTH
+        * (WORLD_HALF_W * 2.0f) - WORLD_HALF_W;
+
+    float worldY =
+        (rowY - 8.0f + icon / 2.0f) / UI_HEIGHT
+        * (WORLD_HALF_H * 2.0f) - WORLD_HALF_H;
+
+    preview.position = glm::vec3(
+        worldX, worldY, 0.0f
+    );
+
+    // Dimensione del modello
+    float modelSize =
+        icon / UI_WIDTH * (WORLD_HALF_W * 2.0f);
+
+    preview.size = glm::vec3(modelSize);
+
+    // Rotazione del modello
+    preview.rotationAxis = glm::vec3(0.0f, 1.0f, 0.0f);
+    preview.angle = 25.0f;
+
+    // Disegno il modello 3D
+    glEnable(GL_DEPTH_TEST);
+
+    shader.use();
+    drawObject(preview);
+
+    glDisable(GL_DEPTH_TEST);
+
+    // Scritta accanto al modello
+    x += icon + gap;
+    drawText(labels[i], x, rowY, scale, COLOR_WHITE);
+    x += TextWidth(labels[i], scale) + space;
+}
     }
 }
 
@@ -777,4 +895,19 @@ void Game::render()
     else if (state == GAME_OVER)
         drawGameOver();
     glEnable(GL_DEPTH_TEST);
+}
+
+void Game::shutdown()
+{
+    pluffaModel.clear();
+    bolideModel.clear();
+    boccinoModel.clear();
+    pozioneVitaModel.clear();
+    pozioneVelenoModel.clear();
+    scopaModel.clear();
+    if (modelShader.ID != 0)
+    {
+        glDeleteProgram(modelShader.ID);
+        modelShader.ID = 0;
+    }
 }

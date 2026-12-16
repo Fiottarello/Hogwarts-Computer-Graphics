@@ -49,7 +49,19 @@ FetchContent_Declare(freetype
     GIT_REPOSITORY https://github.com/freetype/freetype.git
     GIT_TAG        VER-2-13-2)
 
-FetchContent_MakeAvailable(glfw glm freetype)
+# --- Assimp: importazione dei modelli 3D ---
+set(BUILD_SHARED_LIBS OFF CACHE BOOL "" FORCE)
+set(ASSIMP_BUILD_TESTS OFF CACHE BOOL "" FORCE)
+set(ASSIMP_BUILD_ASSIMP_TOOLS OFF CACHE BOOL "" FORCE)
+set(ASSIMP_INSTALL OFF CACHE BOOL "" FORCE)
+set(ASSIMP_WARNINGS_AS_ERRORS OFF CACHE BOOL "" FORCE)
+
+FetchContent_Declare(assimp
+    GIT_REPOSITORY https://github.com/assimp/assimp.git
+    GIT_TAG v5.4.3
+    GIT_SHALLOW TRUE)
+
+FetchContent_MakeAvailable(glfw glm freetype assimp)
 
 # --- I nostri file sorgente ---
 # prende in automatico tutti i .cpp dentro src/
@@ -64,7 +76,12 @@ target_include_directories(QuidditchHogwarts PRIVATE
     external/glad/include
     external/stb)
 
-target_link_libraries(QuidditchHogwarts PRIVATE glfw glm::glm freetype)
+target_link_libraries(QuidditchHogwarts PRIVATE
+    glfw
+    glm::glm
+    freetype
+    assimp::assimp
+)
 
 # dove il gioco cerca shader, texture e font (usato da getResource nel main.cpp, come nel template):
 # la cartella "resources" accanto al programma

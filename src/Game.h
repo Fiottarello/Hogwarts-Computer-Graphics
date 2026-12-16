@@ -30,6 +30,7 @@
 #include "GameObject.h"
 #include "SpriteRenderer.h"
 #include "Button.h"
+#include "Model.h"
 
 #include <GLFW/glfw3.h>
 #include <glm/glm.hpp>
@@ -57,7 +58,8 @@ enum ItemType
     BOCCINO,         // da prendere: tanti punti, ma e' piccolo, veloce e va a zig-zag
     POZIONE_VITA,    // da prendere: +1 vita
     BOLIDE,          // da evitare: toglie una vita
-    POZIONE_VELENO   // da evitare: toglie punti
+    POZIONE_VELENO,   // da evitare: toglie punti
+    SCOPA
 };
 
 class Game
@@ -65,6 +67,7 @@ class Game
 public:
     // carica shader, forme, texture e font e prepara la partita (una volta all'inizio)
     void init();
+    void shutdown();
 
     void processInput(GLFWwindow* window);
     void update(float deltaTime);
@@ -115,9 +118,16 @@ private:
     glm::mat4 view = glm::mat4(1.0f);
     SpriteRenderer sprites;
 
-    // forme
+    // forme e modelli 3D
     Mesh quad;
     Mesh cube;
+    Model pluffaModel;
+    Model bolideModel;
+    Model boccinoModel;
+    Model pozioneVitaModel;
+    Model pozioneVelenoModel;
+    Model scopaModel;
+    Shader modelShader;
 
     // texture
     unsigned int texCampo = 0;

@@ -5,7 +5,7 @@
 
 #include <glad/glad.h>      // GLAD va SEMPRE incluso prima di GLFW
 #include <GLFW/glfw3.h>
-
+#include <assimp/version.h>
 #include <iostream>
 #include <string>
 
@@ -29,6 +29,9 @@ Game game;
 
 int main()
 {
+        std::cout << "Assimp version: "
+              << aiGetVersionMajor() << "."
+              << aiGetVersionMinor() << std::endl;
     // 1) avvio GLFW e chiedo OpenGL 3.3 core 
     glfwInit();
     glfwWindowHint(GLFW_CONTEXT_VERSION_MAJOR, 3);
@@ -86,6 +89,7 @@ int main()
     }
 
     // 7) chiudo tutto
+    game.shutdown();
     glfwTerminate();
     return 0;
 }
