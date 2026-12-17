@@ -31,6 +31,7 @@
 #include "SpriteRenderer.h"
 #include "Button.h"
 #include "Model.h"
+#include "Audio.h"
 
 #include <GLFW/glfw3.h>
 #include <glm/glm.hpp>
@@ -128,6 +129,7 @@ private:
     Model pozioneVelenoModel;
     Model scopaModel;
     Shader modelShader;
+    Audio audio;
 
     // texture
     unsigned int texCampo = 0;

@@ -13,9 +13,10 @@ project(QuidditchHogwarts LANGUAGES C CXX)
 set(CMAKE_CXX_STANDARD 14)               # come nel template del corso
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-# crea il file che usano gli editor (VS Code, CLion) per capire dove sono le librerie
+# crea il file che gli editor (VS Code, CLion) per capire dove sono le librerie
 # (senza, l'editor segna errori finti tipo "glad.h non trovato")
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+set(IRRKLANG_ROOT "${CMAKE_CURRENT_SOURCE_DIR}/external/irrKlang-64bit-1.6.0")
 
 include(FetchContent)
 
@@ -76,11 +77,16 @@ target_include_directories(QuidditchHogwarts PRIVATE
     external/glad/include
     external/stb)
 
+target_include_directories(QuidditchHogwarts PRIVATE
+    "${IRRKLANG_ROOT}/include"
+)
+
 target_link_libraries(QuidditchHogwarts PRIVATE
     glfw
     glm::glm
     freetype
     assimp::assimp
+    "${IRRKLANG_ROOT}/lib/Winx64-visualStudio/irrKlang.lib"
 )
 
 # dove il gioco cerca shader, texture e font (usato da getResource nel main.cpp, come nel template):
@@ -103,3 +109,9 @@ add_custom_command(TARGET QuidditchHogwarts POST_BUILD
 # Visual Studio: fa partire il gioco dalla cartella giusta quando si preme Play
 set_property(TARGET QuidditchHogwarts PROPERTY VS_DEBUGGER_WORKING_DIRECTORY "$<TARGET_FILE_DIR:QuidditchHogwarts>")
 set_property(DIRECTORY ${CMAKE_SOURCE_DIR} PROPERTY VS_STARTUP_PROJECT QuidditchHogwarts)
+
+add_custom_command(TARGET QuidditchHogwarts POST_BUILD
+    COMMAND ${CMAKE_COMMAND} -E copy_if_different
+        "${IRRKLANG_ROOT}/bin/winx64-visualStudio/irrKlang.dll"
+        "$<TARGET_FILE_DIR:QuidditchHogwarts>"
+)

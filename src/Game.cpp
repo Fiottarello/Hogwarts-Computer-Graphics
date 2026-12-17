@@ -173,6 +173,12 @@ void Game::init()
 
     resetGame();
     state = MENU;   // si parte dalla schermata iniziale
+
+    // Inizializzazione audio e musica di sottofondo
+    if (audio.init())
+    {
+        audio.playMusic(getResource("sounds/background.wav"));
+    }
 }
 
 void Game::resetGame()
@@ -905,6 +911,7 @@ void Game::shutdown()
     pozioneVitaModel.clear();
     pozioneVelenoModel.clear();
     scopaModel.clear();
+    audio.shutdown();
     if (modelShader.ID != 0)
     {
         glDeleteProgram(modelShader.ID);
