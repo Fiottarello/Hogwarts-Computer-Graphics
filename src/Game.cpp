@@ -455,10 +455,12 @@ void Game::catchItem(GameObject& item)
     if (item.type == PLUFFA)
     {
         score += POINTS_PLUFFA;
+        audio.playEffect(getResource("sounds/pluffa.wav"));
     }
     else if (item.type == BOCCINO)
     {
         score += POINTS_BOCCINO;
+        audio.playEffect(getResource("sounds/boccino.wav"));
     }
     else if (item.type == POZIONE_VITA)
     {
@@ -467,9 +469,12 @@ void Game::catchItem(GameObject& item)
             lives++;
         else
             score += POINTS_FULL_LIFE;
+
+        audio.playEffect(getResource("sounds/potion.wav"));
     }
     else if (item.type == BOLIDE)
     {
+        audio.playEffect(getResource("sounds/bolide.wav"));
         damagePlayer();
     }
     else if (item.type == POZIONE_VELENO)
@@ -477,6 +482,8 @@ void Game::catchItem(GameObject& item)
         score += POINTS_VELENO;
         if (score < 0)
             score = 0;   // il punteggio non va sotto zero
+
+        audio.playEffect(getResource("sounds/potion.wav"));
     }
 }
 
