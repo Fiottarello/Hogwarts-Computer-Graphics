@@ -16,7 +16,7 @@ By converting the models in .glb format we were aable to import the objects dire
 ## Including sounds and dynamic text.
 
 For the sounds part we added a background music that plays when you start the game. We also added several sound effects that are played in specific events during the gameplay.
-We added sound effects for the following events: uplifting sounds when you catch a Snitch (Boccino) or a Bludger (Bolide), a bottle sound when you take any potion and a hit sound when you get hit by a Bludger (Pluffa).
+We added sound effects for the following events: uplifting sounds when you catch a Snitch (Boccino) or a Quaffle (Pluffa), a bottle sound when you take any potion and a hit sound when you get hit by a Bludger (Bolide).
 
 The dynamic text is immediately used to show the control and goals of the game at the start.
 Constrantly updating text shows the score and lives left of the player.
