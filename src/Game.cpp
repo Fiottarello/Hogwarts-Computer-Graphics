@@ -101,8 +101,8 @@ void Game::init()
     quad = createQuad();
     cube = createCube();
 
-    pluffaModel.load(getResource("models/Bolide.glb"));
-    bolideModel.load(getResource("models/Pluffa.glb"));
+    pluffaModel.load(getResource("models/Pluffa.glb"));
+    bolideModel.load(getResource("models/Bolide.glb"));
     boccinoModel.load(getResource("models/Boccino.glb"));
     pozioneVitaModel.load(getResource("models/pozione_verde.glb"));
     pozioneVelenoModel.load(getResource("models/pozione_viola.glb"));
