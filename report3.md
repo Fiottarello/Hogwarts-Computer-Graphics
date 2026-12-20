@@ -20,4 +20,4 @@ We added sound effects for the following events: uplifting sounds when you catch
 
 The dynamic text is immediately used to show the control and goals of the game at the start.
 Constrantly updating text shows the score and lives left of the player.
-Pop-up text appear to indicate to the player that a new level has been reached at that the game will get toughter.
+Pop-up text appear to indicate to the player that a new level has been reached and that the game will get toughter.
