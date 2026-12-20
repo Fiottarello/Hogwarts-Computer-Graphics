@@ -13,7 +13,7 @@ It uses the Phong lighting model to simulate the light interaction with the obje
 With the Assimp library we imported the game models we made in Blender, such as Boccino. Bolide and Pluffa and used them to replace the placeholder cubes we had in the previous deliberable.
 By converting the models in .glb format we were aable to import the objects directly with also their textures in a single file.
 
-## Including sounds and dynamic text.
+## - Including sounds and dynamic text.
 
 For the sounds part we added a background music that plays when you start the game. We also added several sound effects that are played in specific events during the gameplay.
 We added sound effects for the following events: uplifting sounds when you catch a Snitch (Boccino) or a Quaffle (Pluffa), a bottle sound when you take any potion and a hit sound when you get hit by a Bludger (Bolide).
